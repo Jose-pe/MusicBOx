@@ -1,0 +1,6 @@
+{
+  "name": "Fonoteca",
+  "description": "Biblioteca musical local para explorar, buscar y reproducir tus discos MP3 por artista y álbum, con exportador de proyecto Laravel y Bootstrap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
